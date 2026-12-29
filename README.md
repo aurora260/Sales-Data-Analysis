@@ -32,4 +32,4 @@ Ayush Ganvir
 GitHub: https://github.com/aurora260
 ## Project Dashboard
 
-![Sales Analysis Dashboard](images/sales-analysis.png)
+(images/sales-analysis.png)
