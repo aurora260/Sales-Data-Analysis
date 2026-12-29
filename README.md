@@ -31,7 +31,7 @@ Ayush Ganvir
 
 GitHub: https://github.com/aurora260
 ## Project Dashboard
-
+sales-analysis-dashboard.png
 
 
 
