@@ -30,3 +30,6 @@ To analyze sales performance and extract meaningful insights that can support bu
 Ayush Ganvir
 
 GitHub: https://github.com/aurora260
+## Project Dashboard
+
+![Sales Analysis Dashboard](images/sales-analysis.png)
